@@ -30,5 +30,19 @@ public class Main {
 
 
         System.out.println( s1 + " " + s2 );
+
+        /// String operation
+
+        String s11 = "Java";
+        String s22 = "Java";
+
+        System.out.println(s11 == s22);
+
+        /// Data type converstion
+        double a = 4.5 ;
+        int variable1 = (int)a ;
+
+        System.out.println(variable1);
+
     }
 }
